@@ -239,8 +239,8 @@ const PDFgenerator = ({ tables }) => (
                         <View style={styles.noteAndSignature}>
                             <View style={styles.note}>
                                 <Text>
-                                    Cualquier duda o aclaracion con la hna. Lety
-                                    Aponte
+                                    Cualquier duda o aclaracion con la hna. Jennifer
+                                    Diaz
                                 </Text>
                             </View>
                             <View style={styles.signature}>
